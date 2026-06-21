@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+ollama/models/
+node_modules/
+__pycache__/
+.env
